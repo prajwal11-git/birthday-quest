@@ -1,0 +1,275 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #2a2a3a;
+  --foreground: #3c2f1e;
+  --card: #f5ead0;
+  --card-foreground: #3c2f1e;
+  --popover: #f5ead0;
+  --popover-foreground: #3c2f1e;
+  --primary: #c8a86e;
+  --primary-foreground: #2a1f10;
+  --secondary: #ede0c4;
+  --secondary-foreground: #3c2f1e;
+  --muted: #e8d9b8;
+  --muted-foreground: #7a6b55;
+  --accent: #b89543;
+  --accent-foreground: #fff8e7;
+  --destructive: #d44040;
+  --destructive-foreground: #ffffff;
+  --border: #c9b896;
+  --input: #e8d9b8;
+  --ring: #c8a86e;
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.5rem;
+  --sidebar: #f5ead0;
+  --sidebar-foreground: #3c2f1e;
+  --sidebar-primary: #c8a86e;
+  --sidebar-primary-foreground: #2a1f10;
+  --sidebar-accent: #ede0c4;
+  --sidebar-accent-foreground: #3c2f1e;
+  --sidebar-border: #c9b896;
+  --sidebar-ring: #c8a86e;
+
+  --parchment: #f5ead0;
+  --parchment-dark: #e8d9b8;
+  --parchment-border: #a08860;
+  --book-spine: #6b4c2a;
+  --book-cover: #4a3520;
+  --gold: #c8a86e;
+  --gold-bright: #e8c44a;
+  --tab-experience: #7ab648;
+  --tab-commissions: #c8a86e;
+  --tab-domains: #5b8dbf;
+  --tab-enemies: #c25a4a;
+  --tab-guide: #cc9944;
+  --tab-embattle: #4a9999;
+}
+
+.dark {
+  --background: #1a1a2a;
+  --foreground: #e8d9b8;
+  --card: #2a2a3a;
+  --card-foreground: #e8d9b8;
+  --popover: #2a2a3a;
+  --popover-foreground: #e8d9b8;
+  --primary: #c8a86e;
+  --primary-foreground: #1a1a2a;
+  --secondary: #3a3a4a;
+  --secondary-foreground: #e8d9b8;
+  --muted: #3a3a4a;
+  --muted-foreground: #8a7b65;
+  --accent: #b89543;
+  --accent-foreground: #fff8e7;
+  --destructive: #d44040;
+  --destructive-foreground: #ffffff;
+  --border: #4a4a5a;
+  --input: #3a3a4a;
+  --ring: #c8a86e;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: #2a2a3a;
+  --sidebar-foreground: #e8d9b8;
+  --sidebar-primary: #c8a86e;
+  --sidebar-primary-foreground: #1a1a2a;
+  --sidebar-accent: #3a3a4a;
+  --sidebar-accent-foreground: #e8d9b8;
+  --sidebar-border: #4a4a5a;
+  --sidebar-ring: #c8a86e;
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-parchment: var(--parchment);
+  --color-parchment-dark: var(--parchment-dark);
+  --color-parchment-border: var(--parchment-border);
+  --color-book-spine: var(--book-spine);
+  --color-book-cover: var(--book-cover);
+  --color-gold: var(--gold);
+  --color-gold-bright: var(--gold-bright);
+  --color-tab-experience: var(--tab-experience);
+  --color-tab-commissions: var(--tab-commissions);
+  --color-tab-domains: var(--tab-domains);
+  --color-tab-enemies: var(--tab-enemies);
+  --color-tab-guide: var(--tab-guide);
+  --color-tab-embattle: var(--tab-embattle);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom scrollbar for parchment areas */
+.parchment-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.parchment-scroll::-webkit-scrollbar-track {
+  background: var(--parchment-dark);
+  border-radius: 3px;
+}
+.parchment-scroll::-webkit-scrollbar-thumb {
+  background: var(--parchment-border);
+  border-radius: 3px;
+}
+.parchment-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
+
+/* Glitch animation */
+@keyframes glitch-1 {
+  0%, 100% { clip-path: inset(0 0 90% 0); transform: translate(-2px, 0); }
+  20% { clip-path: inset(30% 0 50% 0); transform: translate(2px, 0); }
+  40% { clip-path: inset(60% 0 10% 0); transform: translate(-1px, 0); }
+  60% { clip-path: inset(10% 0 70% 0); transform: translate(3px, 0); }
+  80% { clip-path: inset(80% 0 0% 0); transform: translate(-3px, 0); }
+}
+@keyframes glitch-2 {
+  0%, 100% { clip-path: inset(85% 0 0 0); transform: translate(2px, 0); }
+  25% { clip-path: inset(0 0 60% 0); transform: translate(-2px, 0); }
+  50% { clip-path: inset(40% 0 20% 0); transform: translate(1px, 0); }
+  75% { clip-path: inset(70% 0 5% 0); transform: translate(-3px, 0); }
+}
+.glitch-text {
+  position: relative;
+}
+.glitch-text::before,
+.glitch-text::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.glitch-text::before {
+  color: #0ff;
+  animation: glitch-1 0.3s infinite linear;
+}
+.glitch-text::after {
+  color: #f0f;
+  animation: glitch-2 0.3s infinite linear;
+}
+
+/* Scanline overlay */
+@keyframes scanline {
+  0% { top: -10%; }
+  100% { top: 110%; }
+}
+.scanline-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 255, 0, 0.03) 2px,
+    rgba(0, 255, 0, 0.03) 4px
+  );
+}
+
+/* Blinking terminal cursor */
+@keyframes blink-cursor {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.terminal-cursor::after {
+  content: '█';
+  animation: blink-cursor 0.8s steps(1) infinite;
+  color: #4ade80;
+}
+
+/* Battle slash effects */
+@keyframes slash-sweep {
+  0% { transform: rotate(-60deg) scaleX(0); opacity: 0; }
+  20% { opacity: 1; }
+  50% { transform: rotate(-60deg) scaleX(1); opacity: 1; }
+  100% { transform: rotate(-60deg) scaleX(1.2); opacity: 0; }
+}
+@keyframes particle-burst {
+  0% { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(var(--px, 20px), var(--py, -30px)) scale(0); opacity: 0; }
+}
+@keyframes float-up {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-60px); opacity: 0; }
+}
+@keyframes hp-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(2px); }
+}
+@keyframes victory-shine {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.animate-slash {
+  animation: slash-sweep 0.4s ease-out forwards;
+}
+.animate-float-up {
+  animation: float-up 1s ease-out forwards;
+}
+.animate-hp-shake {
+  animation: hp-shake 0.3s ease-in-out;
+}
+.animate-victory-shine {
+  background: linear-gradient(90deg, transparent, rgba(232,196,74,0.4), transparent);
+  background-size: 200% 100%;
+  animation: victory-shine 2s linear infinite;
+}
